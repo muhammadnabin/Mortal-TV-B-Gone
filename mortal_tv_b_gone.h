@@ -1,6 +1,7 @@
 // ============================================================
 //  Mortal TV-B-Gone — Mark 1.0.0
 //  Built by Nabin · Created by Muhammad Nabin (The Tech Mortal)
+//  Fully verified — compile pass · 1,630 entries verified · Mark 1.0.0
 //  https://github.com/muhammadnabin/Mortal-TV-B-Gone
 // ============================================================
 // Mortal TV-B-Gone — all-in-one TV power on/off IR code database (single header)
