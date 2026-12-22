@@ -9,7 +9,9 @@
 ![Single file](https://img.shields.io/badge/single_header-.h-00c853?style=for-the-badge&labelColor=0d1f16)
 ![Platform](https://img.shields.io/badge/ESP32%20%7C%20Arduino%20%7C%20ESP--IDF-00b8d4?style=for-the-badge&labelColor=0d1f16)
 
-**By [Muhammad Nabin](https://github.com/muhammadnabin) · The Tech Mortal**
+**By Nabin · Created by [Muhammad Nabin](https://github.com/muhammadnabin) (The Tech Mortal)**
+
+![Mark](https://img.shields.io/badge/Mark-1.0.0-00c853?style=for-the-badge&labelColor=0d1f16)
 
 </div>
 
@@ -17,7 +19,7 @@
 
 ## 📺 What is this?
 
-`tvbgone_all_in_one.h` is a single, portable C/C++ header containing
+`mortal_tv_b_gone.h` is a single, portable C/C++ header containing
 **1,630 unique TV power on/off infrared codes** merged and deduplicated
 from every major public IR database we could extract. Drop it into any
 ESP32 / ESP8266 / Arduino / ESP-IDF project, sweep the codes, and the TV
@@ -78,7 +80,7 @@ merged in the same format.
 ## 🚀 Usage
 
 ```cpp
-#include "tvbgone_all_in_one.h"
+#include "mortal_tv_b_gone.h"
 ```
 
 No project dependency, no library to install. On ESP32/ESP8266 the
@@ -137,5 +139,7 @@ The merge, deduplication and this packaging are by
 
 🟢 *Don't just use technology. Understand it. Build it. Improve it.*
 *Create something that didn't exist before.* 💚
+
+**Mortal TV-B-Gone Mark 1.0.0 — By Nabin · Muhammad Nabin (The Tech Mortal)**
 
 </div>
