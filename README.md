@@ -12,6 +12,8 @@
 
 **Built by Nabin · Created by [Muhammad Nabin](https://github.com/muhammadnabin) (The Tech Mortal)**
 
+✅ **Fully verified — compile pass · 1,630 entries verified · Mark 1.0.0**
+
 [⬇️ Download Mark 1.0.0](https://github.com/muhammadnabin/Mortal-TV-B-Gone/releases) ·
 [📄 mortal_tv_b_gone.h](https://github.com/muhammadnabin/Mortal-TV-B-Gone/blob/main/mortal_tv_b_gone.h) ·
 [🐛 Issues](https://github.com/muhammadnabin/Mortal-TV-B-Gone/issues)
