@@ -9,7 +9,7 @@
 ![Single file](https://img.shields.io/badge/single_header-.h-00c853?style=for-the-badge&labelColor=0d1f16)
 ![Platform](https://img.shields.io/badge/ESP32%20%7C%20Arduino%20%7C%20ESP--IDF-00b8d4?style=for-the-badge&labelColor=0d1f16)
 
-**By Nabin · Created by [Muhammad Nabin](https://github.com/muhammadnabin) (The Tech Mortal)**
+**Built by Nabin · Created by [Muhammad Nabin](https://github.com/muhammadnabin) (The Tech Mortal)**
 
 ![Mark](https://img.shields.io/badge/Mark-1.0.0-00c853?style=for-the-badge&labelColor=0d1f16)
 
@@ -140,6 +140,6 @@ The merge, deduplication and this packaging are by
 🟢 *Don't just use technology. Understand it. Build it. Improve it.*
 *Create something that didn't exist before.* 💚
 
-**Mortal TV-B-Gone Mark 1.0.0 — By Nabin · Muhammad Nabin (The Tech Mortal)**
+**Mortal TV-B-Gone Mark 1.0.0 — Built by Nabin · Muhammad Nabin (The Tech Mortal)**
 
 </div>
